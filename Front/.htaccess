@@ -1,0 +1,9 @@
+DirectoryIndex Index.php index.php
+Options -Indexes
+# Archivos auxiliares que no son páginas
+<FilesMatch "^_.*\.php$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "\.(sql|md|log|bak)$">
+  Require all denied
+</FilesMatch>

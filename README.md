@@ -39,3 +39,14 @@ Estilo clásico de panel administrativo: menú azul marino (`#031641`), contenid
 ![Sistema visual de Citara](assets/sistema-visual.png)
 
 > En los PDF los títulos pueden verse con una tipografía de reemplazo; el diseño final usa Inter.
+
+## Puesta en marcha (backend PHP + MySQL)
+
+1. **Base de datos:** crea una BD vacía e importa `Bd/schema.sql` y `Bd/datos_base.sql` (phpMyAdmin) o, por consola, `php Back/instalar.php` (añade `--demo` para cargar datos de ejemplo). El esquema no usa vistas, triggers ni procedimientos, así que funciona en XAMPP y en InfinityFree.
+2. **Credenciales:** copia `Back/config.example.php` a `Back/config.local.php` y completa host, usuario, clave y BD. Ese archivo está en `.gitignore` y nunca se sube.
+3. **Abrir:** en XAMPP, `http://localhost/Citara/` (redirige a `Front/Index.php`). Registra el negocio en `registro-1.php` o entra con los usuarios demo (`dueno@citara.demo`, `admin@citara.demo`, `laura@citara.demo`, clave `Citara2026`; **cámbiala o no cargues los datos demo en producción**).
+4. **Hosting:** sube todo menos `Back/config.local.php` local; crea uno en el servidor. Los documentos de empleados se guardan en `Back/uploads` (protegido por `.htaccess`) y se sirven con sesión desde `Front/archivo.php`.
+
+Pantalla del televisor: el dueño obtiene el enlace por sede en *Negocio y sedes*; se actualiza sola cada 30 segundos.
+
+Pendiente: reserva pública del cliente y bot de asesoría por chat.

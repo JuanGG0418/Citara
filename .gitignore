@@ -1,0 +1,26 @@
+# Credenciales y configuración local (nunca se suben)
+Back/config.local.php
+.env
+.env.*
+
+# Archivos subidos por usuarios (documentos de empleados)
+Back/uploads/*
+!Back/uploads/.htaccess
+!Back/uploads/.gitkeep
+
+# Registros y temporales
+*.log
+*.bak
+*.tmp
+
+# Editor y sistema
+.vscode/sftp.json
+.vscode/
+.idea/
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Dependencias, por si se agregan
+node_modules/
+vendor/
